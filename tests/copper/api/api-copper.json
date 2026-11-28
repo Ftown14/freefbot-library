@@ -1,0 +1,46 @@
+{
+  "operation_name": "API Copper",
+  "test_type": "copper",
+  "brand": "api",
+  "version": "api-copper",
+  "num_reagents": 1,
+  "totalsteps": 26,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,80,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},520,510,2,30,#",
+    "#,26,30,60,#",
+    "#,50,5,#",
+    "#,10,1,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "822586",
+    "latest_source": "captured-sequences/API Copper.json",
+    "latest_carousel_positions": [
+      4
+    ]
+  }
+}

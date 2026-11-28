@@ -1,0 +1,39 @@
+{
+  "operation_name": "Dosing syringe Value Check",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "dosing-syringe-value-check",
+  "num_reagents": 0,
+  "totalsteps": 21,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,21,#",
+    "#,22,1,1,#",
+    "#,5,40,10,#",
+    "#,6,#",
+    "#,22,1,2,#",
+    "#,16,#",
+    "#,9,5000,#",
+    "#,5,40,20,#",
+    "#,6,#",
+    "#,50,10,#",
+    "#,9,10000,#",
+    "#,50,15,#",
+    "#,5,40,20,#",
+    "#,18,#",
+    "#,5,40,20,#",
+    "#,15,#",
+    "#,21,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827702",
+    "latest_source": "captured-sequences/Dosing syringe Value Check.json",
+    "latest_carousel_positions": []
+  }
+}

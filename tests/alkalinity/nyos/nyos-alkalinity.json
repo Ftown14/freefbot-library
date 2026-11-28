@@ -1,0 +1,49 @@
+{
+  "operation_name": "NYOS Alkalinity",
+  "test_type": "alkalinity",
+  "brand": "nyos",
+  "version": "nyos-alkalinity",
+  "num_reagents": 1,
+  "totalsteps": 61,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},340,340,1,20,#",
+    "#,26,28,5,#",
+    "#,1,{R1},710,0,0,#",
+    "#,32,#",
+    "#,55,33,#",
+    "#,12,20,30,2,1000,1,#",
+    "#,56,#",
+    "#,15,#",
+    "#,7,1,#",
+    "#,4,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "779168",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": [
+      3
+    ]
+  }
+}

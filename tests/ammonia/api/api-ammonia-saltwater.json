@@ -1,0 +1,51 @@
+{
+  "operation_name": "API Ammonia Saltwater",
+  "test_type": "ammonia",
+  "brand": "api",
+  "version": "api-ammonia-saltwater",
+  "num_reagents": 2,
+  "totalsteps": 30,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,4920,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},250,230,3,20,#",
+    "#,26,28,10,#",
+    "#,4,1,#",
+    "#,38,{R2},520,500,1,5,#",
+    "#,26,28,20,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,22,0,1,#",
+    "#,26,28,5,#",
+    "#,50,5,#",
+    "#,10,10,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "821002",
+    "latest_source": "captured-sequences/API Ammonia Saltwater.json",
+    "latest_carousel_positions": [
+      2,
+      3
+    ]
+  }
+}

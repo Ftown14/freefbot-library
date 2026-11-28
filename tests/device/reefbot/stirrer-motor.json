@@ -1,0 +1,28 @@
+{
+  "operation_name": "Stirrer Motor",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "stirrer-motor",
+  "num_reagents": 1,
+  "totalsteps": 8,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,21,#",
+    "#,22,{R1},1,#",
+    "#,26,30,25,#",
+    "#,21,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "777271",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": [
+      3
+    ]
+  }
+}

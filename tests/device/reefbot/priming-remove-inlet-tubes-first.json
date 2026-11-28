@@ -1,0 +1,37 @@
+{
+  "operation_name": "Priming(Remove Inlet Tubes First)",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "priming-remove-inlet-tubes-first",
+  "num_reagents": 0,
+  "totalsteps": 19,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,21,#",
+    "#,8,10000,#",
+    "#,22,0,1,#",
+    "#,42,28,10,#",
+    "#,8,10000,#",
+    "#,42,28,10,#",
+    "#,8,10000,#",
+    "#,42,28,40,#",
+    "#,22,1,1,#",
+    "#,6,#",
+    "#,5,28,10,#",
+    "#,6,#",
+    "#,5,28,40,#",
+    "#,22,0,1,#",
+    "#,42,28,40,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "777272",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": []
+  }
+}

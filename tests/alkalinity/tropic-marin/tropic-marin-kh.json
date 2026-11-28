@@ -1,0 +1,50 @@
+{
+  "operation_name": "Tropic Marin KH",
+  "test_type": "alkalinity",
+  "brand": "tropic-marin",
+  "version": "tropic-marin-kh",
+  "num_reagents": 1,
+  "totalsteps": 49,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,30,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,8,5000,#",
+    "#,9,10020,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,40,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,1,{R1},660,2,20,#",
+    "#,32,#",
+    "#,10,1,#",
+    "#,55,20,#",
+    "#,12,32,28,5,1000,1,#",
+    "#,56,#",
+    "#,15,#",
+    "#,7,1,#",
+    "#,4,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "778811",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": [
+      4
+    ]
+  }
+}

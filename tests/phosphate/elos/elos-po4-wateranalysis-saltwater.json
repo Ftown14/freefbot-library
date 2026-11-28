@@ -1,0 +1,51 @@
+{
+  "operation_name": "Elos PO4 Wateranalysis saltwater",
+  "test_type": "phosphate",
+  "brand": "elos",
+  "version": "elos-po4-wateranalysis-saltwater",
+  "num_reagents": 2,
+  "totalsteps": 30,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,8,5000,#",
+    "#,9,10000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},120,70,2,20,#",
+    "#,26,28,15,#",
+    "#,4,1,#",
+    "#,38,{R2},140,100,5,20,#",
+    "#,26,28,10,#",
+    "#,4,2,#",
+    "#,10,10,#",
+    "#,4,1,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "820480",
+    "latest_source": "captured-sequences/Elos PO4 Wateranalysis saltwater.json",
+    "latest_carousel_positions": [
+      4,
+      5
+    ]
+  }
+}

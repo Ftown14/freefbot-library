@@ -1,0 +1,31 @@
+{
+  "operation_name": "Color Sensor Test and Water Quality",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "color-sensor-test-and-water-quality",
+  "num_reagents": 0,
+  "totalsteps": 13,
+  "sequence": [
+    "#,31,903,#",
+    "#,21,#",
+    "#,22,0,1,#",
+    "#,42,40,30,#",
+    "#,8,10000,#",
+    "#,42,40,20,#",
+    "#,8,10000,#",
+    "#,42,40,20,#",
+    "#,8,10000,#",
+    "#,10,100,#",
+    "#,42,30,20,#",
+    "#,21,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827709",
+    "latest_source": "captured-sequences/Color Sensor Test and Water Quality.json",
+    "latest_carousel_positions": []
+  }
+}

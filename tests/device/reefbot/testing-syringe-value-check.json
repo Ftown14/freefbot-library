@@ -1,0 +1,35 @@
+{
+  "operation_name": "Testing Syringe Value Check",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "testing-syringe-value-check",
+  "num_reagents": 0,
+  "totalsteps": 17,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,21,#",
+    "#,22,1,1,#",
+    "#,5,40,10,#",
+    "#,6,#",
+    "#,16,#",
+    "#,17,500,#",
+    "#,50,15,#",
+    "#,17,1000,#",
+    "#,50,15,#",
+    "#,18,#",
+    "#,5,40,20,#",
+    "#,15,#",
+    "#,21,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827703",
+    "latest_source": "captured-sequences/Testing Syringe Value Check.json",
+    "latest_carousel_positions": []
+  }
+}

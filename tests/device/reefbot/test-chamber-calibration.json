@@ -1,0 +1,35 @@
+{
+  "operation_name": "Test Chamber Calibration",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "test-chamber-calibration",
+  "num_reagents": 0,
+  "totalsteps": 17,
+  "sequence": [
+    "#,31,903,#",
+    "#,21,#",
+    "#,22,0,1,#",
+    "#,42,28,30,#",
+    "#,8,10000,#",
+    "#,42,28,30,#",
+    "#,8,10000,#",
+    "#,42,28,30,#",
+    "#,8,10000,#",
+    "#,42,28,30,#",
+    "#,8,10000,#",
+    "#,42,28,30,#",
+    "#,8,10000,#",
+    "#,21,#",
+    "#,11,255,80,0,#",
+    "#,50,2,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 5,
+    "latest_request_id": "777280",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": []
+  }
+}

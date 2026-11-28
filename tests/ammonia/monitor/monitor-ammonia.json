@@ -1,0 +1,50 @@
+{
+  "operation_name": "Monitor Ammonia",
+  "test_type": "ammonia",
+  "brand": "monitor",
+  "version": "monitor-ammonia",
+  "num_reagents": 2,
+  "totalsteps": 29,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},230,222,3,20,#",
+    "#,26,28,7,#",
+    "#,4,1,#",
+    "#,38,{R2},230,222,1,5,#",
+    "#,26,28,5,#",
+    "#,50,30,#",
+    "#,10,10,#",
+    "#,4,2,#",
+    "#,4,1,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "821008",
+    "latest_source": "captured-sequences/Monitor Ammonia.json",
+    "latest_carousel_positions": [
+      11,
+      12
+    ]
+  }
+}

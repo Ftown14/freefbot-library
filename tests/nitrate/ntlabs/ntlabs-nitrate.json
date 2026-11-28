@@ -1,0 +1,49 @@
+{
+  "operation_name": "NTLABS Nitrate",
+  "test_type": "nitrate",
+  "brand": "ntlabs",
+  "version": "ntlabs-nitrate",
+  "num_reagents": 2,
+  "totalsteps": 28,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,80,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},300,300,2,30,#",
+    "#,26,28,5,#",
+    "#,4,1,1,#",
+    "#,38,{R2},300,300,1,30,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,50,290,#",
+    "#,10,10,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "820380",
+    "latest_source": "captured-sequences/NTLABS Nitrate.json",
+    "latest_carousel_positions": [
+      2,
+      3
+    ]
+  }
+}

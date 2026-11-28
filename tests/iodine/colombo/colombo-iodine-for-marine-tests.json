@@ -1,0 +1,53 @@
+{
+  "operation_name": "Colombo Iodine for Marine Tests",
+  "test_type": "iodine",
+  "brand": "colombo",
+  "version": "colombo-iodine-for-marine-tests",
+  "num_reagents": 2,
+  "totalsteps": 32,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,40,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},270,260,2,10,#",
+    "#,26,28,10,#",
+    "#,4,1,#",
+    "#,38,{R2},270,260,2,10,#",
+    "#,26,28,10,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,50,600,#",
+    "#,22,0,1,#",
+    "#,26,28,10,#",
+    "#,50,2,#",
+    "#,10,100,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "822590",
+    "latest_source": "captured-sequences/Colombo Iodine for Marine Tests.json",
+    "latest_carousel_positions": [
+      9,
+      10
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "operation_name": "Reef Factory PO4(BETA)",
+  "test_type": "phosphate",
+  "brand": "reef-factory",
+  "version": "reef-factory-po4-beta",
+  "num_reagents": 2,
+  "totalsteps": 32,
+  "sequence": [
+    "#,31,903,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,8,5000,#",
+    "#,9,10000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,80,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},200,115,1,10,#",
+    "#,26,28,10,#",
+    "#,15,#",
+    "#,4,1,#",
+    "#,38,{R2},400,141,4,80,#",
+    "#,26,28,30,#",
+    "#,15,#",
+    "#,50,30,#",
+    "#,10,10,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "820477",
+    "latest_source": "captured-sequences/Reef Factory PO4(BETA).json",
+    "latest_carousel_positions": [
+      8,
+      9
+    ]
+  }
+}

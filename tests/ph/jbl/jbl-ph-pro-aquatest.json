@@ -1,0 +1,45 @@
+{
+  "operation_name": "JBL pH Pro Aquatest",
+  "test_type": "ph",
+  "brand": "jbl",
+  "version": "jbl-ph-pro-aquatest",
+  "num_reagents": 1,
+  "totalsteps": 25,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,40,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},180,170,2,30,#",
+    "#,26,28,5,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,10,10,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827483",
+    "latest_source": "captured-sequences/JBL pH Pro Aquatest.json",
+    "latest_carousel_positions": [
+      7
+    ]
+  }
+}

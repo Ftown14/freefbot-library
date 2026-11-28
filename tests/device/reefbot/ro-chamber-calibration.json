@@ -1,0 +1,35 @@
+{
+  "operation_name": "RO Chamber Calibration",
+  "test_type": "device",
+  "brand": "reefbot",
+  "version": "ro-chamber-calibration",
+  "num_reagents": 0,
+  "totalsteps": 17,
+  "sequence": [
+    "#,31,903,#",
+    "#,21,#",
+    "#,22,1,1,#",
+    "#,5,28,15,#",
+    "#,6,#",
+    "#,5,28,15,#",
+    "#,6,#",
+    "#,5,28,15,#",
+    "#,6,#",
+    "#,5,28,15,#",
+    "#,6,#",
+    "#,5,28,15,#",
+    "#,6,#",
+    "#,21,#",
+    "#,11,255,80,0,#",
+    "#,50,2,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "777268",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": []
+  }
+}

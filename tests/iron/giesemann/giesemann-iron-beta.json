@@ -1,0 +1,52 @@
+{
+  "operation_name": "Giesemann Iron(Beta)",
+  "test_type": "iron",
+  "brand": "giesemann",
+  "version": "giesemann-iron-beta",
+  "num_reagents": 2,
+  "totalsteps": 31,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,8,5000,#",
+    "#,9,10000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,80,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},520,510,2,30,#",
+    "#,26,28,5,#",
+    "#,4,1,#",
+    "#,38,{R2},320,312,2,30,#",
+    "#,26,28,15,#",
+    "#,4,1,1,#",
+    "#,4,2,#",
+    "#,50,270,#",
+    "#,10,10,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827685",
+    "latest_source": "captured-sequences/Giesemann Iron(Beta).json",
+    "latest_carousel_positions": [
+      3,
+      4
+    ]
+  }
+}

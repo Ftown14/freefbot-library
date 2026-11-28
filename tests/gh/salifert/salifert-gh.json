@@ -1,0 +1,50 @@
+{
+  "operation_name": "Salifert GH",
+  "test_type": "gh",
+  "brand": "salifert",
+  "version": "salifert-gh",
+  "num_reagents": 1,
+  "totalsteps": 45,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,8,5000,#",
+    "#,9,10020,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,1,{R1},600,1,10,#",
+    "#,32,#",
+    "#,10,1,#",
+    "#,55,16,#",
+    "#,12,35,28,5,1000,1,#",
+    "#,56,#",
+    "#,15,#",
+    "#,7,1,#",
+    "#,4,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "827502",
+    "latest_source": "captured-sequences/Salifert GH.json",
+    "latest_carousel_positions": [
+      9
+    ]
+  }
+}

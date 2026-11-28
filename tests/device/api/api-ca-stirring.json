@@ -1,0 +1,37 @@
+{
+  "operation_name": "API Ca Stirring",
+  "test_type": "device",
+  "brand": "api",
+  "version": "api-ca-stirring",
+  "num_reagents": 2,
+  "totalsteps": 16,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,21,#",
+    "#,22,{R1},1,#",
+    "#,26,22,50,#",
+    "#,26,23,50,#",
+    "#,26,24,80,#",
+    "#,26,20,60,#",
+    "#,22,{R2},1,#",
+    "#,26,20,120,#",
+    "#,26,22,40,#",
+    "#,26,23,60,#",
+    "#,26,24,30,#",
+    "#,21,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 115,
+    "latest_request_id": "777088",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": [
+      11,
+      12
+    ]
+  }
+}

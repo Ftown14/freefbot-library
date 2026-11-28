@@ -1,0 +1,46 @@
+{
+  "operation_name": "Monitor Nitrite",
+  "test_type": "nitrite",
+  "brand": "monitor",
+  "version": "monitor-nitrite",
+  "num_reagents": 1,
+  "totalsteps": 26,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,30,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,40,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},200,170,1,5,#",
+    "#,26,28,5,#",
+    "#,50,30,#",
+    "#,10,10,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "822604",
+    "latest_source": "captured-sequences/Monitor Nitrite.json",
+    "latest_carousel_positions": [
+      10
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "operation_name": "API Calcium High Resolution",
+  "test_type": "calcium",
+  "brand": "api",
+  "version": "api-calcium-high-resolution",
+  "num_reagents": 2,
+  "totalsteps": 105,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,4850,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,40,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},430,420,1,40,#",
+    "#,26,28,20,#",
+    "#,4,1,#",
+    "#,1,{R2},1020,2,90,#",
+    "#,16,#",
+    "#,10,1,#",
+    "#,55,50,#",
+    "#,12,20,28,2,1000,1,#",
+    "#,56,#",
+    "#,15,#",
+    "#,1,{R2},390,0,0,#",
+    "#,16,#",
+    "#,26,28,5,#",
+    "#,55,19,#",
+    "#,12,20,28,2,1000,1,#",
+    "#,56,#",
+    "#,15,#",
+    "#,7,1,#",
+    "#,4,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": {
+    "mode": "TITRATION_ENDPOINT",
+    "endpoint": {
+      "type": "blue_gain",
+      "margin": 5,
+      "r_ceiling": 65,
+      "skip_drops": 2
+    },
+    "calculation": {
+      "ppm_per_drop": 10
+    },
+    "unit": "ppm"
+  },
+  "interpretation_status": "unverified",
+  "captures": {
+    "count": 6,
+    "latest_request_id": "805710",
+    "latest_source": "db:captured_sequences",
+    "latest_carousel_positions": [
+      11,
+      12
+    ]
+  }
+}

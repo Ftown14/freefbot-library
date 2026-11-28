@@ -1,0 +1,1044 @@
+{
+  "schema": "freefbot-library/1",
+  "library_version": "2026.11.28",
+  "contribution_url": "https://freefbot-contributions.bud-af.workers.dev/contribute",
+  "counts": {
+    "untuned": 126,
+    "unverified": 3,
+    "verified": 0
+  },
+  "tests": [
+    {
+      "operation_name": "ABC Alkalinity(BETA)",
+      "test_type": "alkalinity",
+      "brand": "abc",
+      "path": "tests/alkalinity/abc/abc-alkalinity-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "825f4ae2e04345a001319ffbe993ff6f537ff9e18f9d7cba61bb7c90dea45ec9"
+    },
+    {
+      "operation_name": "API Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "api",
+      "path": "tests/alkalinity/api/api-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "f61f37ac090dc5cdfc75ef7ea0ccc354efb7e1d47335bee8710dd5f66386ffa8"
+    },
+    {
+      "operation_name": "API KH Freshwater",
+      "test_type": "alkalinity",
+      "brand": "api",
+      "path": "tests/alkalinity/api/api-kh-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "c9b8aae6ba9af381eb351b134f8d1e9a96fc219a11b7a086be68a0bc4239ff62"
+    },
+    {
+      "operation_name": "Aquaforest Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "aquaforest",
+      "path": "tests/alkalinity/aquaforest/aquaforest-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "41013751b8daa035ef9513add6f8dafc3a0d581381888d2683264647f2a17360"
+    },
+    {
+      "operation_name": "Colombo Alkalinity Saltwater",
+      "test_type": "alkalinity",
+      "brand": "colombo",
+      "path": "tests/alkalinity/colombo/colombo-alkalinity-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "5572a4b4862ff7ff7f7d42f8792253ab81816922a2a61961e8a0c13e76b70e66"
+    },
+    {
+      "operation_name": "Colombo KH Aquatest",
+      "test_type": "alkalinity",
+      "brand": "colombo",
+      "path": "tests/alkalinity/colombo/colombo-kh-aquatest.json",
+      "interpretation_status": "untuned",
+      "sha256": "b603f8570ba17fa19d7fb92856d084cd4e88178ac7c3cefa4beb967c983c98aa"
+    },
+    {
+      "operation_name": "Elos KH Wateranalysis",
+      "test_type": "alkalinity",
+      "brand": "elos",
+      "path": "tests/alkalinity/elos/elos-kh-wateranalysis.json",
+      "interpretation_status": "untuned",
+      "sha256": "dec8f8cab3d74f82d90be56b6e24ae9ec9e993abbdb74069db8f23933c342923"
+    },
+    {
+      "operation_name": "Fauna Marin KH",
+      "test_type": "alkalinity",
+      "brand": "fauna-marin",
+      "path": "tests/alkalinity/fauna-marin/fauna-marin-kh.json",
+      "interpretation_status": "untuned",
+      "sha256": "a21b68d609c0d16d4b20e629f81199032963e43d2e9975899e6c18c92e79829a"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic KH",
+      "test_type": "alkalinity",
+      "brand": "giesemann",
+      "path": "tests/alkalinity/giesemann/giesemann-aquaristic-kh.json",
+      "interpretation_status": "untuned",
+      "sha256": "45b177a8e027632d7c4c8b40aa23e4464fe670ea93c51cc419d44a0f384c1d0c"
+    },
+    {
+      "operation_name": "H2Ocean KH",
+      "test_type": "alkalinity",
+      "brand": "h2ocean",
+      "path": "tests/alkalinity/h2ocean/h2ocean-kh.json",
+      "interpretation_status": "untuned",
+      "sha256": "96f0bd0f0d4dd08c15c76c5c0d1939cc91888b8fd45e1831724c5ef73d11fbd8"
+    },
+    {
+      "operation_name": "JBL Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "jbl",
+      "path": "tests/alkalinity/jbl/jbl-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "877719116a16113e9ddc5d72c3505c1dab64378f8a903d2adce0750739d349a0"
+    },
+    {
+      "operation_name": "Monitor KH Reef",
+      "test_type": "alkalinity",
+      "brand": "monitor",
+      "path": "tests/alkalinity/monitor/monitor-kh-reef.json",
+      "interpretation_status": "untuned",
+      "sha256": "5ee11f52abbd69a2563ea3d4eb5bbe485d893aa1cd1fb9703a96aa958d0a5d32"
+    },
+    {
+      "operation_name": "Monitor Total Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "monitor",
+      "path": "tests/alkalinity/monitor/monitor-total-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "7bc92f2ecc279ce76b09f318ce73c7bdf21c19ec350571cfcc10a2ebbb663e7c"
+    },
+    {
+      "operation_name": "NTLABS Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "ntlabs",
+      "path": "tests/alkalinity/ntlabs/ntlabs-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "927955a070e4caf40810f3c706278e835eda140cd40a5aacab4e3bf033a10b8b"
+    },
+    {
+      "operation_name": "NTLABS Marine KH",
+      "test_type": "alkalinity",
+      "brand": "ntlabs",
+      "path": "tests/alkalinity/ntlabs/ntlabs-marine-kh.json",
+      "interpretation_status": "untuned",
+      "sha256": "63d7bfd52df10429e819eee041eb281187c0b3def60545f4be017fbbfe622612"
+    },
+    {
+      "operation_name": "NYOS Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "nyos",
+      "path": "tests/alkalinity/nyos/nyos-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "7b2be0d02f40bfac7e046e09508b6e1e5638cd0632a8be8e4f303c21a79a5b4b"
+    },
+    {
+      "operation_name": "RedSea Alkalinity pro High Resolution",
+      "test_type": "alkalinity",
+      "brand": "red-sea",
+      "path": "tests/alkalinity/red-sea/redsea-alkalinity-pro-high-resolution.json",
+      "interpretation_status": "untuned",
+      "sha256": "cff3f7e4e422992419e0769b4af790c91f9cdc26846d70d019607b06bcc57b17"
+    },
+    {
+      "operation_name": "RedSea Alkalinity pro",
+      "test_type": "alkalinity",
+      "brand": "red-sea",
+      "path": "tests/alkalinity/red-sea/redsea-alkalinity-pro.json",
+      "interpretation_status": "unverified",
+      "sha256": "2814e1f0336b26f2675ea8f4cd56bd51951f462f8d591bc9a5992f3f961a81af"
+    },
+    {
+      "operation_name": "Reef Factory Kh(BETA)",
+      "test_type": "alkalinity",
+      "brand": "reef-factory",
+      "path": "tests/alkalinity/reef-factory/reef-factory-kh-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "0d0051710b90bd3fecf42c7460740a6334fc0c1e96253b54316345a7e11e998c"
+    },
+    {
+      "operation_name": "Reef Kinetics Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "reef-kinetics",
+      "path": "tests/alkalinity/reef-kinetics/reef-kinetics-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "0cf517b20122413da6233eccbc480b09c0142aab5f6d1111828b80d1105be9d8"
+    },
+    {
+      "operation_name": "Salifert Alkalinity High Resolution",
+      "test_type": "alkalinity",
+      "brand": "salifert",
+      "path": "tests/alkalinity/salifert/salifert-alkalinity-high-resolution.json",
+      "interpretation_status": "untuned",
+      "sha256": "cb60e8802a042fe6de10f96f7d1af0da47cc0ee8a417065611d70b82fedabfa6"
+    },
+    {
+      "operation_name": "Salifert Alkalinity",
+      "test_type": "alkalinity",
+      "brand": "salifert",
+      "path": "tests/alkalinity/salifert/salifert-alkalinity.json",
+      "interpretation_status": "untuned",
+      "sha256": "a10ae0b4bdf1bcbb3871ef33fe0f5da89ca45b48d391b02e33944fe871618620"
+    },
+    {
+      "operation_name": "Tropic Marin KH Pro",
+      "test_type": "alkalinity",
+      "brand": "tropic-marin",
+      "path": "tests/alkalinity/tropic-marin/tropic-marin-kh-pro.json",
+      "interpretation_status": "untuned",
+      "sha256": "8efed1737d6517abb62ebbc5e839fd6fbb433d757cc5b432db588185737508b2"
+    },
+    {
+      "operation_name": "Tropic Marin KH",
+      "test_type": "alkalinity",
+      "brand": "tropic-marin",
+      "path": "tests/alkalinity/tropic-marin/tropic-marin-kh.json",
+      "interpretation_status": "untuned",
+      "sha256": "6cc4431f2c691d41df62874f5fc69a0960d804a0d58ce29753f9ae7571782db7"
+    },
+    {
+      "operation_name": "API Ammonia Freshwater",
+      "test_type": "ammonia",
+      "brand": "api",
+      "path": "tests/ammonia/api/api-ammonia-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "fd59730a124da0435905559ea9f5585071bd214175a2ef43281a5475da661694"
+    },
+    {
+      "operation_name": "API Ammonia Saltwater",
+      "test_type": "ammonia",
+      "brand": "api",
+      "path": "tests/ammonia/api/api-ammonia-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "377e150f42d289542f90b6273a8063b3e16cc98bc056c5ab0c140c34a82120d7"
+    },
+    {
+      "operation_name": "Colombo Ammonia Saltwater",
+      "test_type": "ammonia",
+      "brand": "colombo",
+      "path": "tests/ammonia/colombo/colombo-ammonia-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "0f86b9f2ad9f87d0fc3c1242fa593e2fdf1d7b96670abb49f73bd9a04836e3ff"
+    },
+    {
+      "operation_name": "Colombo NH3 Aquatest",
+      "test_type": "ammonia",
+      "brand": "colombo",
+      "path": "tests/ammonia/colombo/colombo-nh3-aquatest.json",
+      "interpretation_status": "untuned",
+      "sha256": "5df82ab82f7d437656c73cc73963133ab1fe89a139d0328f11d5ba816a391c82"
+    },
+    {
+      "operation_name": "ELOS Ammonium",
+      "test_type": "ammonia",
+      "brand": "elos",
+      "path": "tests/ammonia/elos/elos-ammonium.json",
+      "interpretation_status": "untuned",
+      "sha256": "928b73fc7fa0237427f7490424e51e0326b5964a74e5ce8bf2a6dc2e4680dcb8"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic Ammonia",
+      "test_type": "ammonia",
+      "brand": "giesemann",
+      "path": "tests/ammonia/giesemann/giesemann-aquaristic-ammonia.json",
+      "interpretation_status": "untuned",
+      "sha256": "9c512a03d5e072db220664eb790fd575436e598f9d18c2a827b0faf78f2fa46b"
+    },
+    {
+      "operation_name": "Monitor Ammonia",
+      "test_type": "ammonia",
+      "brand": "monitor",
+      "path": "tests/ammonia/monitor/monitor-ammonia.json",
+      "interpretation_status": "untuned",
+      "sha256": "849fe0f9e87f3f250178b0e921a74d562573707ae53a337050291b0d2a0e613f"
+    },
+    {
+      "operation_name": "NTLABS Ammonia",
+      "test_type": "ammonia",
+      "brand": "ntlabs",
+      "path": "tests/ammonia/ntlabs/ntlabs-ammonia.json",
+      "interpretation_status": "untuned",
+      "sha256": "3cd2ec39e7eea936a6daf52a92dfe96c7621692e8e0d3603766c5f6a97975f04"
+    },
+    {
+      "operation_name": "Salifert Ammonia",
+      "test_type": "ammonia",
+      "brand": "salifert",
+      "path": "tests/ammonia/salifert/salifert-ammonia.json",
+      "interpretation_status": "untuned",
+      "sha256": "41bb8a7aa7a80f18afda827b5ec7fad985c6ce3cf33c9f78c9c1e273f60699d4"
+    },
+    {
+      "operation_name": "ABC Calcium(BETA)",
+      "test_type": "calcium",
+      "brand": "abc",
+      "path": "tests/calcium/abc/abc-calcium-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "d75ba461bfce313e6aa1c5b1bc346996e1100c7556fe0a34fa4fb549b2342282"
+    },
+    {
+      "operation_name": "API Calcium High Resolution",
+      "test_type": "calcium",
+      "brand": "api",
+      "path": "tests/calcium/api/api-calcium-high-resolution.json",
+      "interpretation_status": "unverified",
+      "sha256": "47ea199eaf8a1e9f3204b05c3b3513a799d693b8b58393c1bd890a8794530e6b"
+    },
+    {
+      "operation_name": "API Calcium",
+      "test_type": "calcium",
+      "brand": "api",
+      "path": "tests/calcium/api/api-calcium.json",
+      "interpretation_status": "unverified",
+      "sha256": "d5cf56c23238d5d30da61c24880ddd2b60df661a48cbcb2d59131621d07ee7db"
+    },
+    {
+      "operation_name": "Colombo Calcium(Beta)",
+      "test_type": "calcium",
+      "brand": "colombo",
+      "path": "tests/calcium/colombo/colombo-calcium-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "9f1a4aa59e81ddabeeba85fd946914072dc1fac5c1af6b8062597a4a06278326"
+    },
+    {
+      "operation_name": "Fritz Calcium",
+      "test_type": "calcium",
+      "brand": "fritz",
+      "path": "tests/calcium/fritz/fritz-calcium.json",
+      "interpretation_status": "untuned",
+      "sha256": "210692f008fa66b939433e6981664ba3cea2db14cb4f62a6ea3a18ed9956b730"
+    },
+    {
+      "operation_name": "Monitor Calcium freshwater",
+      "test_type": "calcium",
+      "brand": "monitor",
+      "path": "tests/calcium/monitor/monitor-calcium-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "f656fea7a6c363175dcf3de1253a6f7d4f8cc36768887351ca2026e960620ee7"
+    },
+    {
+      "operation_name": "Monitor Calcium saltwater",
+      "test_type": "calcium",
+      "brand": "monitor",
+      "path": "tests/calcium/monitor/monitor-calcium-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "bc9d79640806d9d70a08dcf9a0d7dceedb11abb9f91a2be0fadee360060b627d"
+    },
+    {
+      "operation_name": "NTLABS Calcium",
+      "test_type": "calcium",
+      "brand": "ntlabs",
+      "path": "tests/calcium/ntlabs/ntlabs-calcium.json",
+      "interpretation_status": "untuned",
+      "sha256": "a80d70e29c7f4386336d85fd1329ae6f484c7d69361fdf48b31d2ff1983c9903"
+    },
+    {
+      "operation_name": "RedSea Calcium",
+      "test_type": "calcium",
+      "brand": "red-sea",
+      "path": "tests/calcium/red-sea/redsea-calcium.json",
+      "interpretation_status": "untuned",
+      "sha256": "f46b8f617ca5e0671a5be0636dd8c5c6b29fed6af5e1e40765c487f1ad756781"
+    },
+    {
+      "operation_name": "Reef Factory Calcium",
+      "test_type": "calcium",
+      "brand": "reef-factory",
+      "path": "tests/calcium/reef-factory/reef-factory-calcium.json",
+      "interpretation_status": "untuned",
+      "sha256": "ec9a2c5eb303450ef1cdfb86a5e6330e1f8a8efb5e31f2e05692579822cbc0d9"
+    },
+    {
+      "operation_name": "JBL ProAquaTest CO2 Direct",
+      "test_type": "co2",
+      "brand": "jbl",
+      "path": "tests/co2/jbl/jbl-proaquatest-co2-direct.json",
+      "interpretation_status": "untuned",
+      "sha256": "27e55ba128f7bca7d6b31f81d2d5c0038d8314ce89d3d215e443c0f78fbc4f4c"
+    },
+    {
+      "operation_name": "API Copper",
+      "test_type": "copper",
+      "brand": "api",
+      "path": "tests/copper/api/api-copper.json",
+      "interpretation_status": "untuned",
+      "sha256": "57b149f4e53f2afb2005fa008fc1107ae71f6e3da24bd37839bf09b3f3ce7edc"
+    },
+    {
+      "operation_name": "Elos Cu Wateranalysis",
+      "test_type": "copper",
+      "brand": "elos",
+      "path": "tests/copper/elos/elos-cu-wateranalysis.json",
+      "interpretation_status": "untuned",
+      "sha256": "3153a2e3aafbeb1630b9af4f90babfa23f8e078c89cf169113bd00042adb79c4"
+    },
+    {
+      "operation_name": "JBL Copper",
+      "test_type": "copper",
+      "brand": "jbl",
+      "path": "tests/copper/jbl/jbl-copper.json",
+      "interpretation_status": "untuned",
+      "sha256": "d9282c59742f2ab2d386b8875c6a0495c175c7233b578dfc57c42ef39debba1f"
+    },
+    {
+      "operation_name": "API Ca Stirring",
+      "test_type": "device",
+      "brand": "api",
+      "path": "tests/device/api/api-ca-stirring.json",
+      "interpretation_status": "untuned",
+      "sha256": "fa846a2e0409c8683daf9866ec4a1f29cdd8cbd217f1890d2e4af15e595413ae"
+    },
+    {
+      "operation_name": "Color Sensor Test and Water Quality",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/color-sensor-test-and-water-quality.json",
+      "interpretation_status": "untuned",
+      "sha256": "410cbadf16ebc820f415b03ca24d3d7f11ef38bde7d479764a44750a8cb982b3"
+    },
+    {
+      "operation_name": "Dosing syringe Value Check",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/dosing-syringe-value-check.json",
+      "interpretation_status": "untuned",
+      "sha256": "31bf757f8c10fae5050e3671e1fd934fea2a3554f629a84bd7f4c09cc90f25f7"
+    },
+    {
+      "operation_name": "Needle Alignment Check",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/needle-alignment-check.json",
+      "interpretation_status": "untuned",
+      "sha256": "e0d4b4543e73ea6d9f317e61a859ecd5f4bffb43d032079ffd66f91bdc7cf03f"
+    },
+    {
+      "operation_name": "Priming(Remove Inlet Tubes First)",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/priming-remove-inlet-tubes-first.json",
+      "interpretation_status": "untuned",
+      "sha256": "bdfa148f2cef5ce5d39e49053484a88395acefa375fd88f3f035f364db44f0bf"
+    },
+    {
+      "operation_name": "RO Chamber Calibration",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/ro-chamber-calibration.json",
+      "interpretation_status": "untuned",
+      "sha256": "dfedfac8827cd7388dacbd847acb72c221d27ab7e7dabb307f49912326563b65"
+    },
+    {
+      "operation_name": "Stirrer Motor",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/stirrer-motor.json",
+      "interpretation_status": "untuned",
+      "sha256": "37bbf62b97447771a9096eea0278b4a8375186e7be6d0529d63b4e312123ca88"
+    },
+    {
+      "operation_name": "Test Chamber Calibration",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/test-chamber-calibration.json",
+      "interpretation_status": "untuned",
+      "sha256": "28366e448853245bc67d51947e034165ab72d14411e52dad97453ab4b02b20fb"
+    },
+    {
+      "operation_name": "Testing Syringe Value Check",
+      "test_type": "device",
+      "brand": "reefbot",
+      "path": "tests/device/reefbot/testing-syringe-value-check.json",
+      "interpretation_status": "untuned",
+      "sha256": "b32c34d7dabca060e68d948291228b1360edd4efa8ba650792d085d6a9dc1e15"
+    },
+    {
+      "operation_name": "API GH",
+      "test_type": "gh",
+      "brand": "api",
+      "path": "tests/gh/api/api-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "869a3a7f0db05222bf24cfd0465e92a02bf11e229605100b3205c08046e10a4d"
+    },
+    {
+      "operation_name": "Colombo GH Aquatest",
+      "test_type": "gh",
+      "brand": "colombo",
+      "path": "tests/gh/colombo/colombo-gh-aquatest.json",
+      "interpretation_status": "untuned",
+      "sha256": "7f682c46d3872b6073ffbbca6af2b53c4b24c47094eb2421c944248c1148f4b9"
+    },
+    {
+      "operation_name": "ELOS GH",
+      "test_type": "gh",
+      "brand": "elos",
+      "path": "tests/gh/elos/elos-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "1b7eb5dc30cc4d1de737499e97a13ebb66e40ac42deee8c5bea65c5b9d52457a"
+    },
+    {
+      "operation_name": "JBL GH",
+      "test_type": "gh",
+      "brand": "jbl",
+      "path": "tests/gh/jbl/jbl-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "03f16f2c977acf6b7e2e8bb5ceb3ed0c89757aa0147a8994cce315b7d92e5bd5"
+    },
+    {
+      "operation_name": "NTLABS GH",
+      "test_type": "gh",
+      "brand": "ntlabs",
+      "path": "tests/gh/ntlabs/ntlabs-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "b58f97ed1ecbaea9b93b7228cc5b354b554b0fbfe54a3c0b5fda081f031f02c6"
+    },
+    {
+      "operation_name": "Salifert GH",
+      "test_type": "gh",
+      "brand": "salifert",
+      "path": "tests/gh/salifert/salifert-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "f2b18131686a6a33e92b6add17020e82c3f36eb0ac824900035b5bdfbc5bf92e"
+    },
+    {
+      "operation_name": "Tropic Marin GH",
+      "test_type": "gh",
+      "brand": "tropic-marin",
+      "path": "tests/gh/tropic-marin/tropic-marin-gh.json",
+      "interpretation_status": "untuned",
+      "sha256": "afdd7a577059b53398bc1305720107a11070681f3cd912605bcf4378bac0ede3"
+    },
+    {
+      "operation_name": "Colombo Iodine for Marine Tests",
+      "test_type": "iodine",
+      "brand": "colombo",
+      "path": "tests/iodine/colombo/colombo-iodine-for-marine-tests.json",
+      "interpretation_status": "untuned",
+      "sha256": "c973283ae00569b6178ad2412c694ef57b63efdb1b821d700a5599c8db520067"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic Iodine",
+      "test_type": "iodine",
+      "brand": "giesemann",
+      "path": "tests/iodine/giesemann/giesemann-aquaristic-iodine.json",
+      "interpretation_status": "untuned",
+      "sha256": "9b5ef4d1753bfa9d20d2c633a0230490a9aba9e69b3e079db44f6c4c5c01c969"
+    },
+    {
+      "operation_name": "Redsea Iodine",
+      "test_type": "iodine",
+      "brand": "red-sea",
+      "path": "tests/iodine/red-sea/redsea-iodine.json",
+      "interpretation_status": "untuned",
+      "sha256": "1b2be1ba33dcf287bac4dbce8486cc476d139d9e25f4ff04d1df58edc75cf31c"
+    },
+    {
+      "operation_name": "Colombo Iron",
+      "test_type": "iron",
+      "brand": "colombo",
+      "path": "tests/iron/colombo/colombo-iron.json",
+      "interpretation_status": "untuned",
+      "sha256": "c8213ec81083a62d387bcf960f2dfa892193b619675081cfbd89c45bf86a10c7"
+    },
+    {
+      "operation_name": "ELOS Iron",
+      "test_type": "iron",
+      "brand": "elos",
+      "path": "tests/iron/elos/elos-iron.json",
+      "interpretation_status": "untuned",
+      "sha256": "366b10e76be56710caa860d1b1258abea8de2a411f501cc97ec8cb2a9a53ba71"
+    },
+    {
+      "operation_name": "Giesemann Iron(Beta)",
+      "test_type": "iron",
+      "brand": "giesemann",
+      "path": "tests/iron/giesemann/giesemann-iron-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "2c9e9103ec2358a683500fbe89f0a8ef46fc2e41f2f248d31c45e0f3bb9895ae"
+    },
+    {
+      "operation_name": "JBL Iron",
+      "test_type": "iron",
+      "brand": "jbl",
+      "path": "tests/iron/jbl/jbl-iron.json",
+      "interpretation_status": "untuned",
+      "sha256": "285b3b242054ebbf03fd14fd9864c5754fa095cc61d5ea0a5d3ab15846ee687b"
+    },
+    {
+      "operation_name": "ABC Magnesium(BETA)",
+      "test_type": "magnesium",
+      "brand": "abc",
+      "path": "tests/magnesium/abc/abc-magnesium-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "c59243247867cb1fc841d124c1d8df9cf63b8da5e4cf7e87f0f9adf7a37ef29f"
+    },
+    {
+      "operation_name": "Colombo Magnesium",
+      "test_type": "magnesium",
+      "brand": "colombo",
+      "path": "tests/magnesium/colombo/colombo-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "2f3a6531bfb4cca48adb8d12adfc04ec0a535d846a8cb3653ab4f05d31336f34"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic Magnesium",
+      "test_type": "magnesium",
+      "brand": "giesemann",
+      "path": "tests/magnesium/giesemann/giesemann-aquaristic-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "cb3435de2535ae430c2a84778c097ba377f4872ccb8f5a6575732f9e1f85c647"
+    },
+    {
+      "operation_name": "H2Ocean Magnesium",
+      "test_type": "magnesium",
+      "brand": "h2ocean",
+      "path": "tests/magnesium/h2ocean/h2ocean-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "4a3d3247008d27b767f8968909d70bd4752d1919f5414bcbf30ff3f848af3710"
+    },
+    {
+      "operation_name": "NTLabs Magnesium",
+      "test_type": "magnesium",
+      "brand": "ntlabs",
+      "path": "tests/magnesium/ntlabs/ntlabs-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "d63958294306027febc052d6ecef83ac8a0a425e824d3833c8f08b86d76b3be3"
+    },
+    {
+      "operation_name": "RedSea Magnesium Pro High Resolution",
+      "test_type": "magnesium",
+      "brand": "red-sea",
+      "path": "tests/magnesium/red-sea/redsea-magnesium-pro-high-resolution.json",
+      "interpretation_status": "untuned",
+      "sha256": "c0ef309955920fbd9d36ca2ae58ffab2489358db9dc7ca98f2e14c8c2a77a9d6"
+    },
+    {
+      "operation_name": "RedSea Magnesium pro",
+      "test_type": "magnesium",
+      "brand": "red-sea",
+      "path": "tests/magnesium/red-sea/redsea-magnesium-pro.json",
+      "interpretation_status": "untuned",
+      "sha256": "d1eb19af20de3b887573fcf810b95524f7996b63b932ea3be94d567692509b5c"
+    },
+    {
+      "operation_name": "Reef Factory Magnesium",
+      "test_type": "magnesium",
+      "brand": "reef-factory",
+      "path": "tests/magnesium/reef-factory/reef-factory-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "0954475206004e7c08d9f33b0ea7f0058fa08235b55d6476b8682d1403132f83"
+    },
+    {
+      "operation_name": "Salifert Magnesium",
+      "test_type": "magnesium",
+      "brand": "salifert",
+      "path": "tests/magnesium/salifert/salifert-magnesium.json",
+      "interpretation_status": "untuned",
+      "sha256": "9b9b15e079e4256b2f6bc06ff207287c5a093bb5d6302058bc5266086c954cfa"
+    },
+    {
+      "operation_name": "API Nitrate Freshwater",
+      "test_type": "nitrate",
+      "brand": "api",
+      "path": "tests/nitrate/api/api-nitrate-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "8adcc21e2f2b2129fbde2ce881488bde8d9de8eb6ea891041e0801627a2b842b"
+    },
+    {
+      "operation_name": "API Nitrate Saltwater",
+      "test_type": "nitrate",
+      "brand": "api",
+      "path": "tests/nitrate/api/api-nitrate-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "088dc1f0b59c6a7a440244133d35ab998763eef5ef10de87ffddcd5f94058af1"
+    },
+    {
+      "operation_name": "faunaMarin NO3",
+      "test_type": "nitrate",
+      "brand": "fauna-marin",
+      "path": "tests/nitrate/fauna-marin/faunamarin-no3.json",
+      "interpretation_status": "untuned",
+      "sha256": "e838ace2f0873ca05adddaf15608ad5652aff122f988be6d2d43b8d130f07b00"
+    },
+    {
+      "operation_name": "Fritz Nitrate",
+      "test_type": "nitrate",
+      "brand": "fritz",
+      "path": "tests/nitrate/fritz/fritz-nitrate.json",
+      "interpretation_status": "untuned",
+      "sha256": "26439741f67ccf8b1e7a1f01e6e3279c1b164816be5fa1f764953954c06f3f33"
+    },
+    {
+      "operation_name": "NTLABS Nitrate",
+      "test_type": "nitrate",
+      "brand": "ntlabs",
+      "path": "tests/nitrate/ntlabs/ntlabs-nitrate.json",
+      "interpretation_status": "untuned",
+      "sha256": "72764dd644bd18aeca1228fb5ff75a5849d9d16c47a082ad9a5398c858c2792e"
+    },
+    {
+      "operation_name": "Tropic Marin NO3 Pro",
+      "test_type": "nitrate",
+      "brand": "tropic-marin",
+      "path": "tests/nitrate/tropic-marin/tropic-marin-no3-pro.json",
+      "interpretation_status": "untuned",
+      "sha256": "aca356b36ca9491c22eefd42e3a1f2288e0d228ee4c7e0ce94c25e536ea5d429"
+    },
+    {
+      "operation_name": "Tropic Marin NO3",
+      "test_type": "nitrate",
+      "brand": "tropic-marin",
+      "path": "tests/nitrate/tropic-marin/tropic-marin-no3.json",
+      "interpretation_status": "untuned",
+      "sha256": "1af43616eb4b2c3484c431398a25f43fbc66ee5fd96646d49940b9d027c264f5"
+    },
+    {
+      "operation_name": "API Nitrite Freshwater",
+      "test_type": "nitrite",
+      "brand": "api",
+      "path": "tests/nitrite/api/api-nitrite-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "60a508aaee94ea8f47a38ab43580c0295198c140eebd7cb492e3066ad0e9f7b8"
+    },
+    {
+      "operation_name": "Colombo Nitrite Saltwater",
+      "test_type": "nitrite",
+      "brand": "colombo",
+      "path": "tests/nitrite/colombo/colombo-nitrite-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "de31cfb0c09d84a7ea6b39ae0a450da57e2992f15eba8652ecee129efa6a92ce"
+    },
+    {
+      "operation_name": "Colombo NO2 Aquatest",
+      "test_type": "nitrite",
+      "brand": "colombo",
+      "path": "tests/nitrite/colombo/colombo-no2-aquatest.json",
+      "interpretation_status": "untuned",
+      "sha256": "3148834a19b4302f86bce465680f093663c28634c6eee3a0a6f970a7e00c4435"
+    },
+    {
+      "operation_name": "Elos NO2 Wateranalysis",
+      "test_type": "nitrite",
+      "brand": "elos",
+      "path": "tests/nitrite/elos/elos-no2-wateranalysis.json",
+      "interpretation_status": "untuned",
+      "sha256": "b53c9cb7fae8535b656201b36c32d1e0fc5081cc0a2d4bd7ba760752fc4487f5"
+    },
+    {
+      "operation_name": "Fauna Marin NO2",
+      "test_type": "nitrite",
+      "brand": "fauna-marin",
+      "path": "tests/nitrite/fauna-marin/fauna-marin-no2.json",
+      "interpretation_status": "untuned",
+      "sha256": "4987f77ebd37d0b1fca179e7342c6f005e17e16181a7b6216b2927c8c375db21"
+    },
+    {
+      "operation_name": "Fritz Nitrite",
+      "test_type": "nitrite",
+      "brand": "fritz",
+      "path": "tests/nitrite/fritz/fritz-nitrite.json",
+      "interpretation_status": "untuned",
+      "sha256": "cc2e666e2391307e0c49b7b6091ed650df7639d2846949029a29aa769bb484e4"
+    },
+    {
+      "operation_name": "Giesemann Nitrite Saltwater",
+      "test_type": "nitrite",
+      "brand": "giesemann",
+      "path": "tests/nitrite/giesemann/giesemann-nitrite-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "7a8658cee7e20f6e6995cb38f55a58fe134daabff58525d78e60e97c26974a3a"
+    },
+    {
+      "operation_name": "Monitor Nitrite",
+      "test_type": "nitrite",
+      "brand": "monitor",
+      "path": "tests/nitrite/monitor/monitor-nitrite.json",
+      "interpretation_status": "untuned",
+      "sha256": "70a34586be7985b24dd41439702c53829c7e434929f0ddd961136617ad03011f"
+    },
+    {
+      "operation_name": "NTLABS Nitrite",
+      "test_type": "nitrite",
+      "brand": "ntlabs",
+      "path": "tests/nitrite/ntlabs/ntlabs-nitrite.json",
+      "interpretation_status": "untuned",
+      "sha256": "f83d3606c6b714377fe377e4d9c0915723fea2dcd7953a92170322d88e9518c1"
+    },
+    {
+      "operation_name": "Tropic Marin NO2 Pro",
+      "test_type": "nitrite",
+      "brand": "tropic-marin",
+      "path": "tests/nitrite/tropic-marin/tropic-marin-no2-pro.json",
+      "interpretation_status": "untuned",
+      "sha256": "236cf14732244262112898d84a81ab0035d495f58f565690932d41d74bd1ea20"
+    },
+    {
+      "operation_name": "Salifert Oxygen(Beta)",
+      "test_type": "oxygen",
+      "brand": "salifert",
+      "path": "tests/oxygen/salifert/salifert-oxygen-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "8ee4370b66a50590507e2f8bb23ec462614c9db5e845da10dbfe3f6c1d235fa4"
+    },
+    {
+      "operation_name": "API pH Freshwater",
+      "test_type": "ph",
+      "brand": "api",
+      "path": "tests/ph/api/api-ph-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "3e0bd8395e8ee786e1801db9d7caf76391c8c563d3ebf4837db06f585be6061e"
+    },
+    {
+      "operation_name": "API pH High Range",
+      "test_type": "ph",
+      "brand": "api",
+      "path": "tests/ph/api/api-ph-high-range.json",
+      "interpretation_status": "untuned",
+      "sha256": "63d05446cd8d6d63bf9a4e050f1c1c0c78834ffa9bfc2828b40c629beceb2cda"
+    },
+    {
+      "operation_name": "Colombo pH Freshwater",
+      "test_type": "ph",
+      "brand": "colombo",
+      "path": "tests/ph/colombo/colombo-ph-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "affa87c1d4a3131d25604735ad2a39b8d0a475078c795cfee6fefa264f1cdc4f"
+    },
+    {
+      "operation_name": "ELOS PH",
+      "test_type": "ph",
+      "brand": "elos",
+      "path": "tests/ph/elos/elos-ph.json",
+      "interpretation_status": "untuned",
+      "sha256": "4c0747ca0ba75e06eac0111b644b41c2e0fb67ecc08fb2f823164cfbc03c741b"
+    },
+    {
+      "operation_name": "JBL pH Pro Aquatest",
+      "test_type": "ph",
+      "brand": "jbl",
+      "path": "tests/ph/jbl/jbl-ph-pro-aquatest.json",
+      "interpretation_status": "untuned",
+      "sha256": "3a978754b9e8e395334b7b7e0c4d0f7191d6eecb53517f26bee9aa766f69bb1a"
+    },
+    {
+      "operation_name": "Monitor pH freshwater",
+      "test_type": "ph",
+      "brand": "monitor",
+      "path": "tests/ph/monitor/monitor-ph-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "3db6ab13fe8332d9f9a9e6a340d371df817d084944a98ff94428a833231a7af1"
+    },
+    {
+      "operation_name": "Monitor pH saltwater",
+      "test_type": "ph",
+      "brand": "monitor",
+      "path": "tests/ph/monitor/monitor-ph-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "0a3a2fa9849dc8700df776f76c9aca0d16053efd1da6b7ef23a7884eb5d96283"
+    },
+    {
+      "operation_name": "NTLABS Marine pH",
+      "test_type": "ph",
+      "brand": "ntlabs",
+      "path": "tests/ph/ntlabs/ntlabs-marine-ph.json",
+      "interpretation_status": "untuned",
+      "sha256": "bdc68bef9af4317ca5819d688075659117a61249a8602c0d7fe91838d9c35bc4"
+    },
+    {
+      "operation_name": "NTLABS pH",
+      "test_type": "ph",
+      "brand": "ntlabs",
+      "path": "tests/ph/ntlabs/ntlabs-ph.json",
+      "interpretation_status": "untuned",
+      "sha256": "cf9e9ca2085c6621e42d3e261a00ed5b770437c3501052377be1aaa4d3dc08b7"
+    },
+    {
+      "operation_name": "Salifert pH",
+      "test_type": "ph",
+      "brand": "salifert",
+      "path": "tests/ph/salifert/salifert-ph.json",
+      "interpretation_status": "untuned",
+      "sha256": "4c06016f0ce96f1e2a7376fa0525de845f87abc3b51d9b6e0d84f370ba1d2ef1"
+    },
+    {
+      "operation_name": "Tropic Marin pH Freshwater",
+      "test_type": "ph",
+      "brand": "tropic-marin",
+      "path": "tests/ph/tropic-marin/tropic-marin-ph-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "406e3847d84be389b8f4af112add741fdd12280d3893e989d3f8d872e275dff8"
+    },
+    {
+      "operation_name": "Tropic Marin pH Saltwater",
+      "test_type": "ph",
+      "brand": "tropic-marin",
+      "path": "tests/ph/tropic-marin/tropic-marin-ph-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "d983b6c5e184ac4f76c148b76cb31929d3856ab6109790dabd1c342411c4839f"
+    },
+    {
+      "operation_name": "API Phosphate",
+      "test_type": "phosphate",
+      "brand": "api",
+      "path": "tests/phosphate/api/api-phosphate.json",
+      "interpretation_status": "untuned",
+      "sha256": "3c0a1e842297f96de65705b8e122017fd5d44c2fbdc6a4368fe5c6249d30bbd8"
+    },
+    {
+      "operation_name": "Colombo PO4 Saltwater",
+      "test_type": "phosphate",
+      "brand": "colombo",
+      "path": "tests/phosphate/colombo/colombo-po4-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "4610cf4553bf6d87029cb4fade268309ea25a1fc4c1c8e68a48639c551f5d41e"
+    },
+    {
+      "operation_name": "Elos PO4 Wateranalysis saltwater",
+      "test_type": "phosphate",
+      "brand": "elos",
+      "path": "tests/phosphate/elos/elos-po4-wateranalysis-saltwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "14654faae653be3ecf59e95ad2a8d87d07d3c60b80d75c58e7f9ce98cee3e22c"
+    },
+    {
+      "operation_name": "FaunaMarinPO4: Highly corrosive– contact us first",
+      "test_type": "phosphate",
+      "brand": "fauna-marin",
+      "path": "tests/phosphate/fauna-marin/faunamarinpo4-highly-corrosive-contact-us-first.json",
+      "interpretation_status": "untuned",
+      "sha256": "8cda7b03676866c6abf91bfa8c14e1d22d558c1fc618c0b3138f5c61e2065f85"
+    },
+    {
+      "operation_name": "Fritz Phosphate",
+      "test_type": "phosphate",
+      "brand": "fritz",
+      "path": "tests/phosphate/fritz/fritz-phosphate.json",
+      "interpretation_status": "untuned",
+      "sha256": "391edd072d12d9614e34edb55ebe90fdba52e99b299530d73215deb003658ed0"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic Phosphate",
+      "test_type": "phosphate",
+      "brand": "giesemann",
+      "path": "tests/phosphate/giesemann/giesemann-aquaristic-phosphate.json",
+      "interpretation_status": "untuned",
+      "sha256": "189cacd0733725cb39a8486b2301993fc5832762c2a37d327268d13b1d689356"
+    },
+    {
+      "operation_name": "NTLABS Marine Phosphate",
+      "test_type": "phosphate",
+      "brand": "ntlabs",
+      "path": "tests/phosphate/ntlabs/ntlabs-marine-phosphate.json",
+      "interpretation_status": "untuned",
+      "sha256": "3932872e27a0756a4bc87a21ba745a24bcc435a4f4ef029036748a632117349c"
+    },
+    {
+      "operation_name": "NTLABS Phosphate freshwater",
+      "test_type": "phosphate",
+      "brand": "ntlabs",
+      "path": "tests/phosphate/ntlabs/ntlabs-phosphate-freshwater.json",
+      "interpretation_status": "untuned",
+      "sha256": "dbd52009b121857cf8e55f91a37d142170443dd1b2985715b068d750421dfa9c"
+    },
+    {
+      "operation_name": "RedSea PO4 Pro High Range 13 drops",
+      "test_type": "phosphate",
+      "brand": "red-sea",
+      "path": "tests/phosphate/red-sea/redsea-po4-pro-high-range-13-drops.json",
+      "interpretation_status": "untuned",
+      "sha256": "a1e72a05f69110ab46fb02868b4d3b77ff835d6d12a3f69da8600580ab19d9e2"
+    },
+    {
+      "operation_name": "RedSea PO4 Pro Low Range 13 drops",
+      "test_type": "phosphate",
+      "brand": "red-sea",
+      "path": "tests/phosphate/red-sea/redsea-po4-pro-low-range-13-drops.json",
+      "interpretation_status": "untuned",
+      "sha256": "d6e57a572825017cf47abdd49d37e06a745ba97a61300dde79d0ad38d0c2d8ab"
+    },
+    {
+      "operation_name": "Reef Factory PO4(BETA)",
+      "test_type": "phosphate",
+      "brand": "reef-factory",
+      "path": "tests/phosphate/reef-factory/reef-factory-po4-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "ea7dc59a5d2832a82b127510b555764aca6d3154f2c86a4a00beee865f118a5e"
+    },
+    {
+      "operation_name": "Salifert Phosphate(Beta)",
+      "test_type": "phosphate",
+      "brand": "salifert",
+      "path": "tests/phosphate/salifert/salifert-phosphate-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "16f6ef9006029867b644c197f6172a253fcbd26364a423fbaefdde94c6510323"
+    },
+    {
+      "operation_name": "TropicMarinPO4: Highly corrosive– contact us first",
+      "test_type": "phosphate",
+      "brand": "tropic-marin",
+      "path": "tests/phosphate/tropic-marin/tropicmarinpo4-highly-corrosive-contact-us-first.json",
+      "interpretation_status": "untuned",
+      "sha256": "02f8d7ca322a649441e998d617cb137e645a7a254fd5408d977acfbf45252d98"
+    },
+    {
+      "operation_name": "Colombo Potassium",
+      "test_type": "potassium",
+      "brand": "colombo",
+      "path": "tests/potassium/colombo/colombo-potassium.json",
+      "interpretation_status": "untuned",
+      "sha256": "9a2989ad317615f2534350c082a45ec72964610e1d3d699d2e4a230de9247737"
+    },
+    {
+      "operation_name": "Fauna Marin Potassium",
+      "test_type": "potassium",
+      "brand": "fauna-marin",
+      "path": "tests/potassium/fauna-marin/fauna-marin-potassium.json",
+      "interpretation_status": "untuned",
+      "sha256": "a2fd914840ed12ca7834e8c0f2a16f9605f1befbcd8c9043e96f953c19416745"
+    },
+    {
+      "operation_name": "Giesemann Aquaristic Potassium/Kalium",
+      "test_type": "potassium",
+      "brand": "giesemann",
+      "path": "tests/potassium/giesemann/giesemann-aquaristic-potassium-kalium.json",
+      "interpretation_status": "untuned",
+      "sha256": "480883bbe07b6e9d26943c42ec9089766e5169f27c2e8446dcd857307b755ada"
+    },
+    {
+      "operation_name": "Salifert Potassium",
+      "test_type": "potassium",
+      "brand": "salifert",
+      "path": "tests/potassium/salifert/salifert-potassium.json",
+      "interpretation_status": "untuned",
+      "sha256": "dbf17361db7efe254a823d1d15f1c36ebfcebaa96c9a032523827bf5e05da34d"
+    },
+    {
+      "operation_name": "Tropic Marin Potassium",
+      "test_type": "potassium",
+      "brand": "tropic-marin",
+      "path": "tests/potassium/tropic-marin/tropic-marin-potassium.json",
+      "interpretation_status": "untuned",
+      "sha256": "6e2ce3049520756d967418d78240c31337e024d0f8307a9943b8b4144c0c5afb"
+    },
+    {
+      "operation_name": "Colombo Silicate(Beta)",
+      "test_type": "silicate",
+      "brand": "colombo",
+      "path": "tests/silicate/colombo/colombo-silicate-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "8ff63211336dd059825c17810b26e00946f7bce4186ea0a416edaa98e3ddac03"
+    },
+    {
+      "operation_name": "JBL Silicate(Beta)",
+      "test_type": "silicate",
+      "brand": "jbl",
+      "path": "tests/silicate/jbl/jbl-silicate-beta.json",
+      "interpretation_status": "untuned",
+      "sha256": "d55306f4485d6e51b9c68579c6f7d8000b0ce7529319fa0b492de6328e3d5411"
+    }
+  ]
+}

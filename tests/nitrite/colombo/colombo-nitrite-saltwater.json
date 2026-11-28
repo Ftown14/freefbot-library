@@ -1,0 +1,46 @@
+{
+  "operation_name": "Colombo Nitrite Saltwater",
+  "test_type": "nitrite",
+  "brand": "colombo",
+  "version": "colombo-nitrite-saltwater",
+  "num_reagents": 1,
+  "totalsteps": 26,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,20,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},280,270,2,30,#",
+    "#,26,28,60,#",
+    "#,50,5,#",
+    "#,10,1,#",
+    "#,4,1,#",
+    "#,4,2,#",
+    "#,7,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "822601",
+    "latest_source": "captured-sequences/Colombo Nitrite Saltwater.json",
+    "latest_carousel_positions": [
+      8
+    ]
+  }
+}

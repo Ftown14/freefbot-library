@@ -1,0 +1,52 @@
+{
+  "operation_name": "NTLABS Ammonia",
+  "test_type": "ammonia",
+  "brand": "ntlabs",
+  "version": "ntlabs-ammonia",
+  "num_reagents": 3,
+  "totalsteps": 30,
+  "sequence": [
+    "#,31,903,#",
+    "#,76,#",
+    "#,78,#",
+    "#,7,1,#",
+    "#,14,#",
+    "#,42,30,30,#",
+    "#,22,0,2,#",
+    "#,16,#",
+    "#,8,10000,#",
+    "#,9,5000,#",
+    "#,15,#",
+    "#,22,0,1,#",
+    "#,42,40,60,#",
+    "#,22,0,2,#",
+    "#,32,#",
+    "#,18,#",
+    "#,15,#",
+    "#,38,{R1},260,250,2,30,#",
+    "#,26,28,5,#",
+    "#,4,1,1,#",
+    "#,38,{R2},260,250,2,30,#",
+    "#,4,1,#",
+    "#,38,{R3},260,250,2,30,#",
+    "#,50,220,#",
+    "#,10,10,#",
+    "#,7,1,#",
+    "#,4,2,#",
+    "#,4,1,#",
+    "#,77,#",
+    "#,31,902,#"
+  ],
+  "color_interpretation": null,
+  "interpretation_status": "untuned",
+  "captures": {
+    "count": 1,
+    "latest_request_id": "821009",
+    "latest_source": "captured-sequences/NTLABS Ammonia.json",
+    "latest_carousel_positions": [
+      2,
+      3,
+      4
+    ]
+  }
+}
